@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-relay"
+version = "0.1.0"
+description = "Portable, encrypted project context for Codex"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[project.scripts]
+relay = "codex_relay.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
